@@ -55,7 +55,7 @@ function App() {
   return (
     <div className="min-h-screen bg-gray-100">
       <header className="fixed top-0 left-0 right-0 z-50 bg-white border-b border-gray-200 px-6 py-3 text-left shadow-sm">
-        <h1 className="text-lg font-semibold text-gray-900">Reddit React Posts</h1>
+        <h1 className="text-lg font-semibold text-gray-900">Reddit Posts</h1>
       </header>
       
       <main className="pt-16 grid grid-cols-1 gap-4 p-4 max-w-4xl mx-auto w-full">
